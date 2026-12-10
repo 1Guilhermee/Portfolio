@@ -1,33 +1,32 @@
-# Portfolio — Guilherme Langa
+# Portfólio do Guilherme
 
-Personal developer portfolio showcasing selected projects, technical skills and professional background.
+Portfólio pessoal de Guilherme Langa, estudante de Ciência da Computação na UVV e desenvolvedor web.
 
-**[View the live website](https://1guilhermee.github.io/Portfolio/index.html)**
+**Site:** https://1guilhermee.github.io/Portfolio/
 
-## Technologies
+## Projetos no portfólio
 
-- HTML
-- CSS
-- JavaScript
+- **Interface Jeans:** loja virtual e página de atacado. [Site](https://interfacejeans.com/)
+- **IRON DISTRICT:** site conceitual de uma academia fictícia, com animações guiadas pela rolagem. [Site](https://iron-district-iota.vercel.app) · [Código](https://github.com/1Guilhermee/iron-district)
+- **Patrick do Gás:** landing page de um açougue em Viana, ES. [Site](https://acougue.guilhermelanga11.workers.dev)
+- **Este portfólio**
 
-## Project structure
+## Tecnologias
 
-| File / directory | Purpose |
-| --- | --- |
-| `index.html` | Main page |
-| `sobre.html` | About page |
-| `portfolio.html` | Portfolio page |
-| `interface-jeans.html` | Interface Jeans project page |
-| `style.css` | Styles |
-| `menu.js` | Navigation script |
-| `assets/`, `Imagens/`, `work/` | Supporting project files |
+HTML, CSS, JavaScript, React, GSAP e Vite.
 
-## Run locally
+## Sobre este repositório
 
-Clone or download this repository and open `index.html` in a browser. For local development, serve the folder with a static web server such as the Live Server extension in VS Code.
+Aqui fica a versão compilada do site, publicada pelo GitHub Pages a partir da raiz da branch `main`.
 
-## Author
+Para ver localmente, sirva a pasta com qualquer servidor estático, por exemplo:
 
-Guilherme Langa — Computer Science student at UVV and web developer.
+```sh
+npx serve .
+```
 
-[LinkedIn](https://www.linkedin.com/in/guilherme-langa-a56444300/)
+## Contato
+
+- E-mail: guilhermelanga11@gmail.com
+- [LinkedIn](https://www.linkedin.com/in/guilherme-langa-a56444300/)
+- [GitHub](https://github.com/1Guilhermee)
